@@ -1,0 +1,17 @@
+<group name="local,authentication,network,">
+  <rule id="100100" level="10">
+    <if_sid>5710</if_sid>
+    <description>Repeated SSH authentication failure - review source and account.</description>
+    <mitre><id>T1110.001</id></mitre>
+  </rule>
+  <rule id="100101" level="12">
+    <match>access denied</match>
+    <description>Access denied event - investigate restricted resource access.</description>
+    <mitre><id>T1078</id></mitre>
+  </rule>
+  <rule id="100102" level="8">
+    <match>blocked connection attempt</match>
+    <description>Blocked network connection attempt - correlate for port scanning.</description>
+    <mitre><id>T1046</id></mitre>
+  </rule>
+</group>

@@ -1,0 +1,1 @@
+@echo off\necho Close the SOC Lab Dashboard terminal window to stop the server.\npause\n
